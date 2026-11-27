@@ -6,7 +6,7 @@ import { CopyEmail } from "@/components/copy-email";
 import { profile, projects, roles, type Writeup } from "@/lib/content";
 import { cn } from "@/lib/utils";
 
-const focus = ["Product & Growth", "Voice AI Agents", "RAG & Retrieval", "Full Stack Systems", "Data-Driven Strategy"];
+const focus = ["Product & Growth", "Voice AI Agents", "RAG & Retrieval", "Data-Driven Strategy"];
 
 // Small visual for projects that have no results table.
 const projectFlow: Record<string, string[]> = {

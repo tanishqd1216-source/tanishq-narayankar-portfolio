@@ -56,31 +56,45 @@ export const roles: Writeup[] = [
     title: "Product & Growth Intern",
     meta: "Vetic, June 2026 to August 2026",
     summary:
-      "Defined requirements for and shipped clinic CX dashboards, mined 2,000+ transcripts to optimize AI voice agents, and built low-latency calling pipelines.",
-    skills: ["LiveKit", "Twilio", "Exotel", "FastAPI", "STT/TTS Pipelines", "Zod", "PostgreSQL"],
+      "Defined requirements for and shipped clinic CX dashboards, mined 2,000+ transcripts to optimize AI voice agents, and built a pilot AI voice agent with automated call grading.",
+    skills: ["LiveKit", "Sarvam", "OpenAI", "Twilio", "Exotel", "LangSmith", "Python"],
     href: "/work/vetic",
     back: "/#work",
     links: [],
     sections: [
       {
-        heading: "CX operations & dashboards",
+        heading: "Experience Manager: CX dashboard",
+        paragraphs: [
+          "What it is: A live, click-through dashboard that summarizes CX quality across Vetic's 6 clinics, replacing manual spreadsheet reviews.",
+        ],
         bullets: [
-          "Worked with cross-functional ops and engineering teams across 6 clinics to define requirements for and ship an Experience Manager CX dashboard, replacing manual spreadsheet reviews.",
-          "Tracked key operational KPIs (appointment volume, sentiment, SOP compliance, escalations), cutting weekly QA review time by 80%.",
+          "At-a-glance snapshot: Shows appointment volume, manager workload, sentiment split, SOP compliance, and escalation resolution on one screen.",
+          "One-click drill-down: Clicking any stat, chart, or bar opens the exact interaction records behind it.",
+          "Summary and detail in one tool: Works as a quick-read overview and a record-level view, without switching tools, cutting weekly QA review time by 80%.",
         ],
       },
       {
-        heading: "AI voice agent product discovery",
+        heading: "Real-time call transcription",
+        paragraphs: [
+          "What it is: A transcription bridge that turns live Vetic calls into transcripts ready for call analysis.",
+        ],
         bullets: [
-          "Mined 2,000+ historical call transcripts for Vetic's AI voice agent to build a comprehensive FAQ, call-flow scripts, and a 40+ category escalation taxonomy.",
-          "Improved agent resolution accuracy from 75% to 95% through encoded business rules, guardrails, and fallback handling for edge cases.",
+          "Live streaming: Streams Exotel's live call audio into real-time transcription with sub-100ms latency.",
+          "Structured transcripts: Produces role-labeled, timestamped transcripts for each call leg, with 99% speaker-labeling accuracy.",
+          "Built for phone audio: Uses speech-to-text settings tuned for telephony, with safeguards against orphaned sessions. Processes 100+ calls/day in production.",
+          "Call analysis: Mined 2,000+ historical call transcripts into an FAQ, call-flow scripts, and a 40+ category escalation taxonomy. Encoded them as business rules and guardrails, reaching 95% resolution accuracy.",
         ],
       },
       {
-        heading: "Real-time voice engineering",
+        heading: "AI voice agent",
+        paragraphs: [
+          "What it is: A voice agent that calls pet owners after a bad grooming appointment and answers inbound support calls. It apologizes, logs the complaint, routes it to the right team, and promises a follow-up.",
+        ],
         bullets: [
-          "Built an end-to-end voice-agent calling pipeline (STT → LLM → TTS) with a Twilio-to-LiveKit calling engine achieving ~1.0s average round-trip latency, tested across 300+ live calls and cutting manual review time by 90%.",
-          "Developed a real-time transcription bridge connecting Exotel's live call audio streaming API, achieving sub-100ms latency and 99% speaker-labeling accuracy while processing 100+ calls/day in production.",
+          "How it works: Real-time calls run on LiveKit, with Sarvam and OpenAI's gpt-4o-mini handling speech and responses. Business rules stop it from offering unauthorized refunds, skipping ETAs, or mishandling emergencies.",
+          "Prototype to rebuild: Started with a Twilio + Claude prototype on free trial credits, where every test was a billed phone call. Moved to browser-based calls on LiveKit so testing was free, then cut latency from ~5.3s per turn to ~1.0s average round-trip, tested across 300+ live calls.",
+          "Model chosen on data: Picked gpt-4o-mini over a cheaper-listed model after a timed 100-query test showed the alternative was slower and cost more per output token. Reached a 96.7% prompt-cache hit rate.",
+          "Automated call grading: Built an eval harness that grades every call against 12+ business rules with a separate gpt-5 judge in LangSmith, cutting manual review time by 90%. Passed 30/30 on the golden test set, with 71–72% routing accuracy across 100 calls.",
         ],
       },
     ],
