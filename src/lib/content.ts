@@ -132,7 +132,7 @@ export const projects: Writeup[] = [
     skills: ["TypeScript", "Express", "Prisma", "Next.js", "PostgreSQL", "LiveKit", "Zod"],
     href: "/projects/voice-agent-dashboard",
     back: "/#projects",
-    links: [{ label: "GitHub", href: "https://github.com/tanishqd1216-source", home: true }],
+    links: [{ label: "GitHub", href: "https://github.com/tanishqd1216-source/ai-call-agent", home: true }],
     sections: [
       {
         heading: "Architecture & event ingestion",
