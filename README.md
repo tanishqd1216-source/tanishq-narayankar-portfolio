@@ -1,8 +1,10 @@
-# Nadeem Shabir Mir
+# Tanishq Narayankar
 
-Personal portfolio for hiring conversations. It covers internships in document intelligence, real-time voice, and speech-data engineering, plus two public projects: Autonomous SWE Agent and ResearchGPT.
+Personal portfolio for hiring conversations. Tanishq is a B.Tech Mechanical Engineering student at IIT Bombay (Class of 2027), open to Product & Growth roles.
 
-The page is meant to be sent with a résumé. A recruiter can scan the opening and the three roles. An engineer can read the project write-ups, including scope limits.
+The site covers two internships — Product & Growth at Vetic (AI voice agents, CX dashboards, real-time calling pipelines) and Founder's Office at GradPipe (user research, growth, RAG pipelines) — plus two projects: a Voice Agent Dashboard & Persistence Layer and the Pending Justices judicial-backlog case study (top 10 of 400+ teams at ConsultX, IIT Bombay).
+
+The page is meant to be sent with a résumé. A recruiter can scan the opening and the two roles. An engineer can read the project write-ups.
 
 ## Run it locally
 
@@ -15,18 +17,18 @@ Open [http://127.0.0.1:3847](http://127.0.0.1:3847).
 
 ## Portrait
 
-The hero uses `public/portrait.jpg`. To replace it, save a new 4:5 photo at that path. `portraitSrc` in `src/lib/content.ts` points at it.
+The hero uses `public/tanishq-portrait.jpg` (4:5) on desktop and `public/tanishq-avatar.jpg` (square face crop) on phones. To replace them, save new photos at those paths. `portraitSrc` and `portraitFaceSrc` in `src/lib/content.ts` point at them.
 
 ## Edit the copy
 
-All names, dates, role descriptions, and project text live in `src/lib/content.ts`.
+All names, dates, role descriptions, and project text live in `src/lib/content.ts`. The résumé PDF is at `public/Tanishq_1Pg_Product.pdf`.
 
 Deep links:
 
 - `/#work` for experience
 - `/#projects` for projects
-- `/work/alimento`, `/work/bharatrix`, `/work/quansys`
-- `/projects/researchgpt`, `/projects/swe-agent`
+- `/work/vetic`, `/work/gradpipe`
+- `/projects/voice-agent-dashboard`, `/projects/pending-justices`
 - `/#contact`
 
 ## Production
