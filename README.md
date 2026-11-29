@@ -38,4 +38,4 @@ npm run build
 npm start
 ```
 
-Set `NEXT_PUBLIC_SITE_URL` only if you later add a canonical URL. The site does not require API keys.
+The live site is [tanishqnarayankarfolio.vercel.app](https://tanishqnarayankarfolio.vercel.app), deployed on Vercel from `main`. Its address is the fallback for `metadataBase` in `src/app/layout.tsx`, which builds full URLs for link previews. If you move to a custom domain, set `NEXT_PUBLIC_SITE_URL` in Vercel or change that fallback. The site does not require API keys.
