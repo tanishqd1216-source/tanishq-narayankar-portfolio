@@ -13,8 +13,8 @@ export const profile = {
   github: "https://github.com/tanishqd1216-source",
   githubHandle: "tanishqd1216-source",
   linkedin: "https://www.linkedin.com/in/tanishq-narayankar-5a9688338/",
-  portraitSrc: "/nadeem-portrait.jpg",
-  portraitFaceSrc: "/nadeem-avatar.jpg",
+  portraitSrc: "/tanishq-portrait.jpg",
+  portraitFaceSrc: "/tanishq-avatar.jpg",
   availability: "Open to Product & Growth roles.",
 };
 
