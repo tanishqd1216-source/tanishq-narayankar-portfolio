@@ -28,7 +28,7 @@ const description =
   "B.Tech student at IIT Bombay. Experienced in product discovery, growth engineering, real-time voice agents, and data-driven systems.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://tanishq-narayankar.vercel.app"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://tanishqnarayankarfolio.vercel.app"),
   title: {
     default: "Tanishq Narayankar | Product & Growth",
     template: "%s | Tanishq Narayankar",
